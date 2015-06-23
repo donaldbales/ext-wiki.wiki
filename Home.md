@@ -3,11 +3,24 @@
 ## HOWTO Generate a Workspace
     cd </path/to/ext-release>
     sencha generate workspace </path/to/workspace>
+for example:
+    cd /htdocs/ext-5.1.0
+    sencha generate workspace \test
 
 ## HOWTO Generate a Application
     cd </path/to/ext-release>
     sencha generate app <appName> </path/to/workspace/appname>
+for example:
+    cd /htdocs/ext-5.1.0
+    sencha generate app testApp \testworkspace\testapp
 
+***
+
+    Sencha Cmd v5.1.3.61
+    [INF] Processing Build Descriptor : default
+    [INF] Loading app json manifest...
+    [INF] Appending content to C:\testworkspace\testapp/bootstrap.js
+    [INF] Writing content to C:\testworkspace\testapp/bootstrap.json
 
 ## app.json
 * If you modify app.json you must export it to bootstrap.json by issuing: 
