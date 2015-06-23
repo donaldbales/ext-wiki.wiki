@@ -37,6 +37,20 @@ for example:
 
     `Ext.define();`
 
+* To define class properties and methods add `statics: {}` to the config obj:
+  
+For example:
+    Ext.define('the class name', {
+        requires: ['Ext.window.MessageBox'],
+        statics: {
+            aProperty: 'This property is a string',
+            aMethod: function() {
+                Ext.Msg.alert('A Title', 'A method!');
+            }
+        }
+    });
+
+
 * To instantiate a class:
 
     `var anInstance = Ext.create(<class name>, <config object>);`
