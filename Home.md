@@ -39,7 +39,8 @@ for example:
 
 * To define class properties and methods add `statics: {}` to the config obj:
   
-For example:
+for example:
+
     Ext.define('the class name', {
         requires: ['Ext.window.MessageBox'],
         statics: {
