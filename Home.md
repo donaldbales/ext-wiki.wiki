@@ -36,7 +36,7 @@ for example:
 
 for example:
 
-    "classpath": "${app.dir}/app,**${workspace.dir}/shared**
+    "classpath": "${app.dir}/app,${workspace.dir}/shared",
 
 ## Ext
 * To define a class:
