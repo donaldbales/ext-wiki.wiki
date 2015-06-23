@@ -32,10 +32,13 @@ for example:
 ## Ext
 * To define a class:
 
-    Ext.define();
+   Ext.define();
+
 * To instantiate a class:
 
-    var anInstance = Ext.create(<class name>, <config object>);
+   var anInstance = Ext.create(<class name>, <config object>);
+
 * To instantiate a class by xtype:
 
-    var anInstance = Ext.widget(<xtype name>, <config obj>);
+   var anInstance = Ext.widget(<xtype name>, <config obj>);
+
