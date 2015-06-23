@@ -1,4 +1,5 @@
 # What I Know About ExtJS5
+* API Docs: http://docs.sencha.com/extjs/5.1/5.1.0-apidocs/#!/api
 
 ## HOWTO Generate a Workspace
     cd </path/to/ext-release>
