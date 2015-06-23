@@ -4,6 +4,7 @@
     cd </path/to/ext-release>
     sencha generate workspace </path/to/workspace>
 for example:
+
     cd /htdocs/ext-5.1.0
     sencha generate workspace \test
 
@@ -11,6 +12,7 @@ for example:
     cd </path/to/ext-release>
     sencha generate app <appName> </path/to/workspace/appname>
 for example:
+
     cd /htdocs/ext-5.1.0
     sencha generate app testApp \testworkspace\testapp
 
