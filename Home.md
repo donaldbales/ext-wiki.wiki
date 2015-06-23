@@ -32,6 +32,12 @@ for example:
 
     `sencha app refresh`
 
+* Modify `classpath` to add any shared directories
+
+for example:
+
+    "classpath": "${app.dir}/app,**${workspace.dir}/shared**
+
 ## Ext
 * To define a class:
 
