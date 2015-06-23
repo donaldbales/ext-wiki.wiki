@@ -51,6 +51,7 @@ for example:
         }
     });
 
+* To define a singleton, add `singleton: true,`
 
 * To instantiate a class:
 
