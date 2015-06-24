@@ -10,7 +10,7 @@ for example:
     cd /htdocs/ext-5.1.0
     sencha generate workspace \test
 
-## HOWTO Generate a Application
+## HOWTO Generate an Application
     cd </path/to/ext-release>
     sencha generate app <appName> </path/to/workspace/appname>
 
