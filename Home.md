@@ -31,6 +31,7 @@ for example:
 * The top-level namespaces and the actual class names should be CamelCased. Everything else should be all lower-cased. 
 * Method and variable names should always be in camelCased. This also applies to acronyms.
 * Static class properties that are constants should be all upper-cased.
+* When creating a new UI class, the decision must be made whether that class should own an instance of a Component, or to extend that Component. It is recommended to extend the nearest base class to the functionality required. 
 
 
 ## app.json
