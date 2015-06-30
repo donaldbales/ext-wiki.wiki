@@ -29,7 +29,7 @@ for example:
 
 ## Conventions
 * The top-level namespaces and the actual class names should be CamelCased. Everything else should be all lower-cased. 
-
+* Method and variable names should always be in camelCased. This also applies to acronyms.
 ## app.json
 * If you modify app.json you must export it to bootstrap.json by issuing: 
 
@@ -69,5 +69,4 @@ for example:
 * To instantiate a class by xtype:
 
     `var anInstance = Ext.widget(<xtype name>, <config obj>);`
-
 
