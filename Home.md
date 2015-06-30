@@ -27,6 +27,9 @@ for example:
     [INF] Appending content to C:\testworkspace\testapp/bootstrap.js
     [INF] Writing content to C:\testworkspace\testapp/bootstrap.json
 
+## Conventions
+* The top-level namespaces and the actual class names should be CamelCased. Everything else should be all lower-cased. 
+
 ## app.json
 * If you modify app.json you must export it to bootstrap.json by issuing: 
 
