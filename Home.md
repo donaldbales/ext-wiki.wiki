@@ -47,7 +47,7 @@ for example:
 ## Ext
 * To define a class:
 
-    `Ext.define();`
+    `Ext.define(className, members, onClassCreated);`
 
 * To define class properties and methods add `statics: {}` to the config obj:
   
