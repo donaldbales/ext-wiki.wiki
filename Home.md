@@ -27,6 +27,10 @@ for example:
     [INF] Appending content to C:\testworkspace\testapp/bootstrap.js
     [INF] Writing content to C:\testworkspace\testapp/bootstrap.json
 
+Now, to access it for development use this URL:
+
+    http://localhost/testworkspace/testapp/
+
 ## Conventions
 * The top-level namespaces and the actual class names should be CamelCased. Everything else should be all lower-cased. 
 * Method and variable names should always be in camelCased. This also applies to acronyms.
