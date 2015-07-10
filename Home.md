@@ -27,6 +27,10 @@ for example:
     [INF] Appending content to C:\testworkspace\testapp/bootstrap.js
     [INF] Writing content to C:\testworkspace\testapp/bootstrap.json
 
+Next, run the web server from a command window:
+
+    sencha web -port 80 start
+
 Now, to access it for development use this URL:
 
     http://localhost/testworkspace/testapp/
