@@ -12,20 +12,20 @@ for example:
 
 ## HOWTO Generate an Application
     cd </path/to/ext-release>
-    sencha generate app <appName> </path/to/workspace/appname>
+    sencha generate app <AppName> </path/to/workspace/AppName>
 
 for example:
 
     cd /htdocs/ext-5.1.0
-    sencha generate app testApp \testworkspace\testapp
+    sencha generate app TestApp \testworkspace\TestApp
 
 ***
 
     Sencha Cmd v5.1.3.61
     [INF] Processing Build Descriptor : default
     [INF] Loading app json manifest...
-    [INF] Appending content to C:\testworkspace\testapp/bootstrap.js
-    [INF] Writing content to C:\testworkspace\testapp/bootstrap.json
+    [INF] Appending content to C:\testworkspace\TestApp/bootstrap.js
+    [INF] Writing content to C:\testworkspace\TestApp/bootstrap.json
 
 Next, run the web server from a command window:
 
@@ -33,7 +33,16 @@ Next, run the web server from a command window:
 
 Now, to access it for development use this URL:
 
-    http://localhost/testworkspace/testapp/
+    http://localhost/testworkspace/TestApp/
+
+## HOWTO Generate a View
+    cd </path/to/app-root>
+    sencha generate view <viewDirectory>.<ViewName> 
+
+for example:
+
+    cd /htdocs/MyApp
+    sencha generate view myview.MyView
 
 ## Conventions
 * The top-level namespaces and the actual class names should be CamelCased. Everything else should be all lower-cased. 
