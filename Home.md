@@ -44,6 +44,17 @@ for example:
     cd /htdocs/MyApp
     sencha generate view myview.MyView
 
+## HOWTO Generate a Model
+    cd </path/to/app-root>
+    sencha generate model <comma delimited list of field names> -n <modelDirectory>.<ModelName> 
+
+for example:
+
+    cd /htdocs/MyApp
+    sencha generate model id,firstName,lastName,genderId,birthDate mymodel.MyModel
+
+
+
 ## Conventions
 * The top-level namespaces and the actual class names should be CamelCased. Everything else should be all lower-cased. 
 * Method and variable names should always be in camelCased. This also applies to acronyms.
