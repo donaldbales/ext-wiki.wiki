@@ -1,6 +1,10 @@
 # What I Know About ExtJS5
 * API Docs: http://docs.sencha.com/extjs/5.1/5.1.0-apidocs/#!/api
 
+## Must Have Browser Plugins
+### Chrome
+* Chrome Clear Cache http://bit.ly/1o27cJR
+
 ## HOWTO Generate a Workspace
     cd </path/to/ext-release>
     sencha generate workspace </path/to/workspace>
