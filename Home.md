@@ -4,7 +4,7 @@
 ## Must Have Browser Plugins
 ### Chrome
 * Chrome Clear Cache http://bit.ly/1o27cJR
-* JSONView http://bitly/1hvTe0r
+* JSONView http://bit.ly/1hvTe0r
 * POSTMan http://bit.ly18JpMha
 
 
