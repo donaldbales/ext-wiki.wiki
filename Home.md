@@ -5,7 +5,8 @@
 ### Chrome
 * Chrome Clear Cache http://bit.ly/1o27cJR
 * JSONView http://bit.ly/1hvTe0r
-* POSTMan http://bit.ly/18JpMha
+* POSTMan2 http://bit.ly/18JpMha
+* POSTMan3 https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop
 
 
 ## HOWTO Generate a Workspace
