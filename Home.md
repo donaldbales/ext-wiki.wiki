@@ -7,7 +7,7 @@
 * JSONView http://bit.ly/1hvTe0r
 * POSTMan2 http://bit.ly/18JpMha
 * POSTMan3 https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop
-
+* POSTMan Interceptor https://chrome.google.com/webstore/detail/postman-interceptor/aicmkgpgakddgnaphhhpliifpcfhicfo
 
 ## HOWTO Generate a Workspace
     cd </path/to/ext-release>
